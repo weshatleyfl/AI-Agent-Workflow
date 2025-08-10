@@ -1,0 +1,15 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Envs
+.venv/
+.env*
+
+# IDE
+.vscode/
+.idea/
+
+# Packaging
+dist/
+build/
